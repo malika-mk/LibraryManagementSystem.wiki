@@ -1,0 +1,2 @@
+Welcome to the LibraryManagementSystem wiki!
+Текила скрипты из документации находятся в самой презентации: https://www.canva.com/design/DAGZRj6AOIg/VqhCkkI5PhZrAzIpBSGyCQ/edit?utm_content=DAGZRj6AOIg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
